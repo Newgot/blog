@@ -1,0 +1,11 @@
+{
+  "require": {
+    "smarty/smarty": "^4.5",
+    "ext-pdo": "*"
+  },
+  "autoload": {
+    "psr-4": {
+      "app\\": "app/"
+    }
+  }
+}
